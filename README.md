@@ -11,4 +11,4 @@ This project showcases my skills, projects, and experience as a developer/design
 
 👉 vercel: https://code-alpha-portfolio-kappa.vercel.app/
 
-👉
+👉 GitHub: https://github.com/kashaf0007/CodeAlpha_Portfolio
