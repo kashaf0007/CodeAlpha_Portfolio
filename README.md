@@ -9,6 +9,6 @@ This project showcases my skills, projects, and experience as a developer/design
 
 # 📸 Preview
 
-👉
+👉 vercel: https://code-alpha-portfolio-kappa.vercel.app/
 
 👉
